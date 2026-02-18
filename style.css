@@ -1,0 +1,153 @@
+* {
+    margin: 0 !important;
+    /* padding: 0 !important; */
+    /* box-sizing: border-box !important; */
+}
+
+.navbar-nav {
+    width: 100%;
+    justify-content: end;
+}
+
+.primary {
+    color: #ECAD15;
+}
+
+.nav-link:hover {
+    color: #ECAD15;
+}
+
+.secondary {
+    color: #595858;
+}
+
+
+
+.black {
+    color: black;
+}
+
+.bg-black {
+    background-color: black;
+    color: white;
+}
+
+.bg-primary {
+    background-color: #ECAD15 !important;
+    color: white;
+}
+
+.container-fluid {
+    position: relative;
+    border: 0px solid red;
+}
+
+/* 
+.carousel-item{
+
+} */
+
+.carousel-control-prev {
+    width: 50px;
+    height: 50px;
+    position: absolute !important;
+    bottom: -100px !important;
+    left: 0px !important;
+    top: auto !important;
+    border-radius: 50%;
+    opacity: 1;
+}
+
+.carousel-control-next {
+    width: 50px;
+    height: 50px;
+    position: absolute !important;
+    bottom: -100px !important;
+    left: 70px !important;
+    top: auto !important;
+    border-radius: 50%;
+    background-color: #ECAD15 !important;
+    opacity: 1;
+}
+
+.shop {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 0px solid green;
+}
+
+.btn-shop {
+    display: flex;
+    gap: 10px
+}
+
+.card-img-top {
+    width: 100px;
+    height: 100px;
+
+}
+
+.card {
+    border: 3px dotted black;
+    width: 18rem;
+    border-radius: 0%;
+}
+
+.container-fluid {
+    position: relative;
+}
+
+/* .position-primary{
+    position: absolute;
+    top: 300px;
+    right: -750px;
+}
+
+.position-secondary{
+    position: absolute;
+    top: 360px;
+    right: -750px;
+} */
+
+.testimonial-carousel-btn-primary {
+    position: absolute;
+    top: 300px;
+    left: 50px;
+}
+
+.testimonial-carousel-btn-secondary {
+    position: absolute;
+    top: 300px;
+    right: 50px;
+}
+
+.send-btn {
+    width: 150px;
+    height: 50px;
+    border-radius: 30px;
+}
+
+.height-map {
+    height: 400px;
+}
+
+.footer-text:hover{
+    color: #ECAD15; 
+}
+
+@media (min-width: 992px) {
+    .card {
+        width: 14rem;
+    }
+
+    .img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .height-map {
+        height: auto;
+    }
+
+}
